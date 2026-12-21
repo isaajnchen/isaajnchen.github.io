@@ -57,9 +57,9 @@ Brief Design Review
 
 <b>Custom Pulley Mounting</b>
 
-Rather than putting a stock pulley on the motor shaft, I designed a custom 3D-printed nylon input pulley with 3 through holes that bolt straight into the 3 tapped M3 holes on the weapon motor's rotating can (14 mm bolt circle). Mounting on the can kept the transmission compact enough to leave room for the battery, and let us choose our own reduction instead of being limited to stock pulley sizes. Moving from a 1.15:1 to a 1.1:1 reduction also enlarged the input pulley, which gave 0.736 mm more nylon around those fastener holes.
+Rather than putting a stock pulley on the motor shaft, I designed a custom 3D-printed nylon input pulley with 3 through holes that bolt straight into the 3 tapped M3 holes on the weapon motor's rotating can (14 mm bolt circle). Mounting on the can kept the transmission compact enough to leave room for the battery, and let us choose our own reduction instead of being limited to stock pulley sizes. Moreover, moving from a 1.15:1 to a 1.1:1 reduction enlarged the input pulley, giving 0.736 mm more nylon around those fastener holes.
 
-Since CAD only gives a nominal belt length (about 230 mm), I printed a tension rig with an adjustable center-to-center distance in order to find the real operating tension and true center distance.
+Since CAD only gives a nominal belt length (about 230 mm), I printed a tension rig with an adjustable center-to-center distance in order to find the real operating tension and true center distance. From this rig, we set our final center-to-center distance at 71.625 mm.
 
 <div style="margin-top: 10px; margin-bottom: 30px;">
 {% include image-gallery.html images="cad-transmission.png, belt-variables.png" height="280" captions="Weapon transmission with the top plate removed|Variable table driving the belt and pulley geometry" %}
@@ -90,7 +90,7 @@ Since CAD only gives a nominal belt length (about 230 mm), I printed a tension r
 Improvising Without Our Weapon
 ---
 
-Our custom weapon did not arrive in time for competition, so we had to improvise with a substitute. Since the substitute weapon was narrower and didn't take up the whole shaft length between the chassis frames, we 3D printed spacers to fill the extra space on the weapon shaft, keeping the weapon centered and the belt in line with the pulleys.
+With our custom weapon not arriving in time for competition, we had to improvise with a substitute. Since the substitute weapon was narrower and didn't take up the whole shaft length between the chassis frames, we 3D printed spacers to fill the extra space on the weapon shaft, keeping the weapon centered and the belt in line with the pulleys.
 
 <div style="margin-top: 10px; margin-bottom: 30px;">
 {% include image-gallery.html images="top-down.jpg, assembled.jpg" height="380" captions="Top-down view with the substitute weapon and printed spacer|Final assembly on the workbench" %}
