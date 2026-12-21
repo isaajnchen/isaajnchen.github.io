@@ -24,17 +24,17 @@ Weapon at a Glance
 
 | | |
 |---|---|
-| Weapon | Single-tooth beater, heat-treated 4340 steel, 42.1 mm impactor radius |
+| Weapon | Single-tooth beater, heat-treated 4340 steel |
 | Weapon speed | 16,730 rpm |
-| Tip speed | 74 m/s (about 166 mph, under the 250 mph safety limit) |
+| Tip speed | 74 m/s (~166 mph) |
 | Stored kinetic energy | 476 J (450 J target) |
 | Bite | 17.1 mm at 8 mph closing speed |
 | Weapon motor | 1300 kV brushless |
-| Belt | MB-section V-belt, 6 mm wide, 230 mm purchased length |
+| Belt | MB V-belt, 6 mm wide, 230 mm length |
 | Reduction | 1.1 : 1 |
-| Output pulley | Purchased MB30 V-belt pulley, 30 mm pitch diameter |
-| Input pulley | Custom 3D-printed nylon, bolted through 3 holes into the motor can's M3 taps, 27.273 mm pitch diameter, MB groove 5.25 mm deep and 6.728 mm wide |
-| Center-to-center distance | 71.625 mm, set on the tension rig |
+| Output pulley | Purchased MB30, 30 mm pitch diameter |
+| Input pulley | Custom 3D-printed nylon, ~27.3 mm pitch diameter, MB V-belt profile |
+| Center-to-center distance | ~71.6 mm |
 
 <span style="font-size: 13px">Weapon speed, tip speed, energy, and bite were calculated at our earlier 1.15 : 1 reduction.</span>
 
