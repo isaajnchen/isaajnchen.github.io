@@ -52,8 +52,7 @@ Brief Design Review
 
 <b>V-Belt Weapon Transmission</b>
  - Purchased MB30 pulley on the weapon shaft, 3D-printed nylon input pulley on the weapon motor, and 6 mm wide MB V-belts
- - Belt drive keeps the motor out of the weapon's direct impact load path
- - V-belt allows for slippage, which a toothed timing belt doesn't, while still having better grip than a flat belt
+ - V-belt allows for slippage under heavy loads, protecting the motor in a way a toothed timing belt can't, while still having better grip than a flat belt
  - Onshape model built around a variable table, so changing the reduction ratio automatically resizes the input pulley, groove geometry, and belt length
 
 <b>Custom Pulley Mounting</b>
