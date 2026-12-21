@@ -23,35 +23,59 @@ Weapon at a Glance
 
 | | |
 |---|---|
-| Drive | 1.1:1 V-belt transmission |
-| Energy target | 450 J stored kinetic energy |
-| Safety limit | 250 mph maximum tip speed |
-| Pulley pitch diameters | 27.273 mm input, 30 mm output |
-| Center-to-center distance | 71.625 mm |
-| Belt pitch length | 233.24 mm |
+| Weapon | Single-tooth beater, heat-treated 4340 steel |
+| Impactor radius | 42.1 mm |
+| Weapon speed | 16,730 rpm |
+| Tip speed | 74 m/s (about 166 mph, under the 250 mph safety limit) |
+| Stored kinetic energy | 476 J (450 J target) |
+| Bite | 17.1 mm at 8 mph closing speed |
+| Transmission | 1.1:1 MB V-belt, 1300 kV weapon motor |
+
+<span style="font-size: 13px">Weapon speed, tip speed, and energy were calculated at our earlier 1.15:1 reduction.</span>
 
 Brief Design Review
 ---
 
-<b>V-Belt Weapon Transmission</b>
- - A slight 1.1:1 reduction reaches the 450 J energy target while keeping the weapon under the 250 mph safety limit
- - Belt drive isolates the motor from impact shock on the weapon shaft, unlike a direct drive
-
-<b>Parametric Transmission Model</b>
- - Built the transmission in Onshape around a variable table, so changing the reduction ratio automatically re-sizes the input pulley, groove geometry, and belt length
- - The output pulley was purchased with a fixed 30 mm pitch, so the input pulley and center distance were driven from it
-
-<b>Custom Pulley Mounting</b>
- - Designed a custom mounting solution for the input pulley on the weapon motor, since no off-the-shelf pulley fit our motor and belt combination
- - Parametric CAD only gives a nominal belt length, so I printed a test rig to measure the real operating tension and lock in the true center distance
-
-<b>Armor and Frame</b>
- - Sloped outer armor deflects hits, with a carbon fiber top plate over the electronics bay
- - Bolted, separate frame pieces so damaged parts can be swapped quickly
+<b>Weapon</b>
+ - Custom single-tooth beater, machined from heat-treated 4340 steel by an outside shop
+ - Mounted on a tapped hollow steel shaft with premade 10 mm inserts
+ - Designed with no internal fillets to keep it simple to machine
 
 <div style="margin-top: 10px; margin-bottom: 30px;">
-{% include image-gallery.html images="cad-transmission.png, belt-variables.png" height="300" captions="Weapon transmission with the top plate removed|Variable table driving the belt and pulley geometry" %}
+{% include image-gallery.html images="weapon-cad.png, weapon-profile.png" height="240" captions="Beater weapon in Onshape|Side profile of the single tooth" %}
 </div>
+
+<b>V-Belt Weapon Transmission</b>
+ - The belt runs on a purchased MB30 pulley on the weapon shaft and a 3D-printed nylon input pulley on the weapon motor, using 6 mm wide MB V-belts
+ - A belt drive keeps the motor out of the weapon's direct impact load path
+ - Built the transmission in Onshape around a variable table, so changing the reduction ratio automatically resizes the input pulley, groove geometry, and belt length
+
+<b>Custom Pulley Mounting</b>
+ - No off-the-shelf pulley fit our weapon motor, so I designed a printed nylon input pulley that bolts to the motor through 3 tapped M3 holes
+ - Moving from a 1.15:1 to a 1.1:1 reduction enlarged the input pulley, giving 0.736 mm more material around those fastener holes in the nylon
+ - CAD gives only a nominal belt length (about 230 mm), so I printed a tension rig with adjustable center-to-center distance to find the real operating tension and true center distance
+
+<div style="margin-top: 10px; margin-bottom: 30px;">
+{% include image-gallery.html images="cad-transmission.png, belt-variables.png" height="280" captions="Weapon transmission with the top plate removed|Variable table driving the belt and pulley geometry" %}
+</div>
+
+<div style="margin-top: 10px; margin-bottom: 30px;">
+{% include image-gallery.html images="v-groove-section.png, tension-rig.jpg, input-pulley-drawing.png" height="240" captions="V-belt seated in the pulley groove|3D-printed tension rig|Input pulley mounting holes" %}
+</div>
+
+<b>Drive and Wheels</b>
+ - 2-wheel brushless direct drive saves space and weight, with 63 mm wheels
+ - Polyurethane tires cast in a mold around printed 95A TPU hubs, with an alignment nub, holes for demolding, and a heavy weight holding the hub down while curing
+ - 0.04" spring steel cleats around the wheel for traction
+
+<div style="margin-top: 10px; margin-bottom: 30px;">
+{% include image-gallery.html images="wheel-design.png" height="300" captions="Wheel hub, cleat, and casting mold" %}
+</div>
+
+<b>Armor and Frame</b>
+ - Sloped 95A TPU armor mounted on standoffs: 30° and 10 mm thick on the sides, 10° and 6 mm thick on the back
+ - UHMW forks bolted to the armor only, so hits don't tear the frame, with a 45° tip to resist bending upward
+ - UHMW side and back plates, with carbon fiber top and bottom plates
 
 Improvising Without Our Weapon
 ---
