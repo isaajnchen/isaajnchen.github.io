@@ -5,7 +5,7 @@
             <h1 class="hero-name">{{ site.name }}</h1>
             {% if site.headline %}<p class="hero-headline">{{ site.headline }}</p>{% endif %}
             {% if site.pitch %}<p class="hero-pitch">{{ site.pitch }}</p>{% endif %}
-            <p class="hero-intro">{{ site.description }}</p>
+            {% if site.description %}<p class="hero-intro">{{ site.description }}</p>{% endif %}
 
             <div class="hero-actions">
                 <a class="btn btn-primary" href="{{ site.resume-url }}" target="_blank" rel="noopener noreferrer">
