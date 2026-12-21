@@ -499,7 +499,7 @@ footer {
     min-height: 150px; 
     flex-shrink: 0;
     background-color: white;
-    width: 100vw;
+    width: 100%;
     position: relative;
     left: 50%;
     transform: translateX(-50%);
