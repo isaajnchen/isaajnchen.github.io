@@ -1,36 +1,54 @@
 ---
 layout: wrapper
 ---
+{% assign folder_path = page.path | split: "/" | slice: 0, 2 | join: "/" %}
+{% assign image_path = "/" | append: folder_path | append: page['main-image'] %}
+<article class="post-view">
+    <a class="post-back" href="/#projects"><i class="fa-solid fa-arrow-left"></i> All projects</a>
 
-<div class="post-view">
-    <!-- Image Box -->
-    <div class="summary" style="width: 100%; height: auto; display: block; clear: both;">
-        {% assign folder_path = page.path | split: "/" | slice: 0, 2 | join: "/" %}
-        {% assign image_path = "/" | append: folder_path | append: page['main-image'] %}       
-        <img src="{{ image_path }}" alt="{{ page.title }} image" style="width: 100%; height: auto; max-height: 60vh; object-fit: contain; display: block; margin: 0 auto 20px auto;">
-    </div> 
-        
-    <!-- Text Content Area -->
-    <div class="title-header" style="display: block; width: 100%; clear: both; padding-left: 40px; padding-right: 40px; box-sizing: border-box;">
-        <div style="display: block; width: 100%; clear: both;">
-            <h1 style="display: inline-block; margin-bottom: 0;">{{ page.title }}</h1>
-        </div>
-  
-        {% if page.subtitle %}
-        <div style="display: block; width: 100%; clear: both; margin-top: 4px;">
-            <p class="project-subtitle" style="margin: 0; font-size: 1rem; color: #555;">
-                {{ page.subtitle }}
-            </p>
-        </div>
+    <figure class="post-cover">
+        <img src="{{ image_path }}" alt="{{ page.title | strip_html }}">
+    </figure>
+
+    <header class="post-header">
+        {% if page.subtitle %}<p class="post-date">{{ page.subtitle }}</p>{% endif %}
+        <h1>{{ page.title }}</h1>
+        {% if page.skills %}
+        <ul class="post-skills">
+            {% for skill in page.skills %}<li>{{ skill }}</li>{% endfor %}
+        </ul>
         {% endif %}
-    </div>
+    </header>
 
-    <div class="project-description" style="display: block; width: 100%; clear: both; margin-top: 20px; padding-left: 40px; box-sizing: border-box;">
+    {% if page.description %}
+    <section class="post-overview">
         <h2>Project Overview</h2>
         <p>{{ page.description }}</p>
-    </div>
-      
-    <div class="content" style="display: block; width: 100%; clear: both; margin-top: 20px;">
+    </section>
+    {% endif %}
+
+    <div class="post-body">
         {{ content }}
     </div>
+</article>
+
+<div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox-close" type="button" aria-label="Close">&times;</button>
+    <img alt="">
 </div>
+<script>
+(function () {
+    var box = document.getElementById('lightbox');
+    var big = box.querySelector('img');
+    document.querySelectorAll('.post-body .image-gallery img').forEach(function (img) {
+        img.addEventListener('click', function () {
+            big.src = img.currentSrc || img.src;
+            big.alt = img.alt;
+            box.hidden = false;
+        });
+    });
+    function close() { box.hidden = true; big.src = ''; }
+    box.addEventListener('click', close);
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+})();
+</script>
