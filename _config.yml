@@ -33,7 +33,6 @@ resume-url: /assets/resume/Isaac_Chen_Resume.pdf
 
 external-links:    # input only your own url slug. The icons with missing entries will not appear.
   linkedin: isaajnchen
-  github: isaajnchen
   medium:            # https://medium.com/@{your url slug} 
   x-twitter:   # https://x.com/{your url slug} 
   threads:            # https://threads.net/@{your url slug} 
@@ -53,7 +52,6 @@ skills:
       - DFMA
       - 3D Printing
       - Polyurethane Casting
-      - Concept Sketching
 
   - category: Electromechanical Assembly and Reliability
     tools:
