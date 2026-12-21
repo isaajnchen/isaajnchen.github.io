@@ -39,7 +39,7 @@ layout: wrapper
         {{ content }}
     </div>
 
-    {% assign others = site.projects | where_exp: "p", "p.url != page.url" %}
+    {% assign others = site.projects | sort: "order", "last" | where_exp: "p", "p.url != page.url" %}
     {% if others.size > 0 %}
     <nav class="more-projects" aria-label="More projects">
         <p class="more-label">More projects</p>
