@@ -93,7 +93,7 @@ Improvising Without Our Weapon
 Our custom weapon did not arrive in time for competition, so we ran a substitute weapon that was narrower than the one the transmission was designed around. To keep it centered and keep the belt and pulley in line, we filled the extra space on the weapon shaft with 3D-printed spacers.
 
 <div style="margin-top: 10px; margin-bottom: 30px;">
-{% include image-gallery.html images="top-down.jpg, assembled.jpg" height="380" captions="Top-down view with the substitute weapon and printed spacer|Ready for battle!" %}
+{% include image-gallery.html images="top-down.jpg, assembled.jpg" height="380" captions="Top-down view with the substitute weapon and printed spacer|Final assembly on the workbench" %}
 </div>
 
 Maintenance Procedure
