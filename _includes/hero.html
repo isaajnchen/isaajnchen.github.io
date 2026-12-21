@@ -1,7 +1,7 @@
 <section class="hero" id="top">
     <div class="hero-grid">
         <div class="hero-text">
-            {% if site.role %}<p class="eyebrow"><span class="dot" aria-hidden="true"></span>{{ site.role }}</p>{% endif %}
+            {% if site.role %}<p class="eyebrow">{{ site.role }}</p>{% endif %}
             <h1 class="hero-name">{{ site.name }}</h1>
             {% if site.headline %}<p class="hero-headline">{{ site.headline }}</p>{% endif %}
             {% if site.pitch %}<p class="hero-pitch">{{ site.pitch }}</p>{% endif %}
@@ -28,8 +28,6 @@
             <div class="photo-frame">
                 <img src="{{ site.profile_image | remove_first: '.' }}" alt="Portrait of {{ site.name }}" width="560" height="560">
             </div>
-            <span class="corner tl" aria-hidden="true"></span>
-            <span class="corner br" aria-hidden="true"></span>
         </div>
     </div>
 </section>
