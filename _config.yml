@@ -26,13 +26,14 @@ profile_image: ./assets/images/profile-image/avatar.jpg
 
 # Link your resume
 # You can place your resume in assets/resume/{resume.pdf or add external link such as pdf saved in google drive 
-resume-url: https://drive.google.com/file/d/1s03DhHVi_dzpaZcc_j2Tw-GNlAJIAF3k/view?usp=sharing # or /assets/resume/resume.pdf
+resume-url: /assets/resume/Isaac_Chen_Resume.pdf
 
 
 # Set up external links - this will show up as small icons next to your name.
 
 external-links:    # input only your own url slug. The icons with missing entries will not appear.
-  linkedin:    #isaajnchen
+  linkedin: isaajnchen
+  github: isaajnchen
   medium:            # https://medium.com/@{your url slug} 
   x-twitter:   # https://x.com/{your url slug} 
   threads:            # https://threads.net/@{your url slug} 
@@ -44,37 +45,44 @@ external-links:    # input only your own url slug. The icons with missing entrie
 
 # Skills Section - Add the list of your Skills by categories/tools. The indentation for each level needs to be precise. 
 skills:
-  - category: Labratory Techniques
+  - category: Mechanical Design and Fabrication
     tools:
-      - UV-Vis Spectrophotometry
+      - Parametric CAD (Onshape)
+      - CNC Technical Drawings
+      - GD&T
+      - DFMA
+      - 3D Printing
+      - Polyurethane Casting
+      - Concept Sketching
+
+  - category: Electromechanical Assembly and Reliability
+    tools:
+      - Soldering
+      - Wire Harness Assembly
+      - Multimeter Troubleshooting
+      - Preventive Maintenance
+
+  - category: Laboratory and Process Techniques
+    tools:
+      - Pelletizing Press
+      - Sieve Analysis
       - Sol-Gel Synthesis
       - Antisolvent Precipitation
-      - Buffer Solution Preparation
-      - Dilutions
-      - Ball Mill
-      - Micropipetting
-      - Syringe Filtration
-      - Vacuum Filtration
+      - UV-Vis Spectrophotometry
+      - Vacuum and Syringe Filtration
       - Centrifugation
-      - pH Meter
 
-  - category: Mechanical Design and Assembly 
+  - category: Software
     tools:
-      - Concept Sketching
-      - Onshape (CAD)
-      - Soldering
-      - Multimeter
-  - category: Computational Tools and Data Visualization
-    tools:
+      - Excel
       - Python
       - Matplotlib
-      - Excel
-      - Origin
-      
-
+      - Aspen Plus
 
 # Contact Form Setup. Setup an account and copy over the key. When someone fills out the form, it will be received in your email.
-formspree-key:   https://formspree.io/f/{8-digit key}
+# The contact section uses email and LinkedIn buttons instead of a form, so no key is needed.
+# To add a form later, paste your Formspree endpoint here, e.g. https://formspree.io/f/abcd1234
+formspree-key:
 
 
 
