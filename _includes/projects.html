@@ -1,27 +1,30 @@
-<!-- SECTION 3: project -->
-<section id="projects" class="project-grid-section">
-    <h2>Projects</h2>
-
-    <div class="grid-container">
-        {% for item in site.projects %}
-    <a href="{{ item.url }}" class="project-link">
-        <div class="project-card">
-            {% assign folder_path = item.path | split: "/" | slice: 0, 2 | join: "/" %}
-            {% assign image_path = "/" | append: folder_path | append: item['main-image'] %}
-            <!-- Inline styling enforces variable organic scaling, clearing legacy cache blocks -->
-            <img src="{{ image_path }}" alt="{{ item.title }} image" style="width: 100% !important; height: auto !important; max-height: none !important; display: block !important;">
-            <h3 class="project-title">{{ item.title }}</h3>
-            <h4 class="project-subtitle">{{ item.subtitle }}</h4>
-            <div class="project-skills" style="margin-top: 10px; margin-bottom: 10px;">
-                {% for skill in item.skills %}
-                    <span class="skill">{{ skill }}</span>
-                {% endfor %}
-            </div>
-            <p class="project-description">{{ item.description }}</p>
-            <button class="read-more">Read more →</button>
-        </div>
-    </a>
-{% endfor %}
+<section id="projects" class="section">
+    <div class="section-head reveal">
+        <span class="section-index">01</span>
+        <h2>Projects</h2>
     </div>
 
- </section>
+    <div class="project-grid">
+        {% assign projects = site.projects %}
+        {% for item in projects %}
+        {% assign folder_path = item.path | split: "/" | slice: 0, 2 | join: "/" %}
+        {% assign image_path = "/" | append: folder_path | append: item['main-image'] %}
+        <a href="{{ item.url }}" class="project-card reveal">
+            <div class="card-media">
+                <img src="{{ image_path }}" alt="{{ item.title | strip_html }}" loading="lazy">
+            </div>
+            <div class="card-body">
+                {% if item.subtitle %}<p class="card-date">{{ item.subtitle }}</p>{% endif %}
+                <h3 class="card-title">{{ item.title }}</h3>
+                <p class="card-desc">{{ item.description }}</p>
+                {% if item.skills %}
+                <ul class="tags">
+                    {% for skill in item.skills %}<li>{{ skill }}</li>{% endfor %}
+                </ul>
+                {% endif %}
+                <span class="card-more">View project <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+        </a>
+        {% endfor %}
+    </div>
+</section>

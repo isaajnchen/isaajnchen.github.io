@@ -1,43 +1,21 @@
-<!-- _includes/nav.html -->
-<nav>
-    <div class="left">
-        <a href="/">{{site.name}}</a>
-    </div>
+<header class="site-nav">
+    <nav class="nav-inner" aria-label="Main">
+        <a class="brand" href="/">
+            <span class="brand-mark" aria-hidden="true">IC</span>
+            <span class="brand-name">{{ site.name }}</span>
+        </a>
 
-    <!-- Desktop Menu -->
-    <div class="right desktop-nav">
-        <a href="/">
-            <span>Home</span>
-        </a>
-        <a href="/#projects">
-            <span>Projects</span>
-        </a>
-        <a href="/#skills">
-            <span>Skills</span>
-        </a>
-        <a href="{{site.resume-url}}" target="_blank" rel="noopener noreferrer">
-            <span>Resume</span>
-        </a>
-    </div>
+        <button class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">
+            <span></span><span></span>
+        </button>
 
-    <!-- Mobile Menu Button -->
-    <button class="menu-toggle" aria-label="Toggle menu">
-        <i class="fa fa-bars fa-2x"></i>
-    </button>
-
-    <!-- Mobile Menu -->
-    <div class="mobile-nav">
-        <a href="/">
-            <span>Home</span>
-        </a>
-        <a href="/#projects/">
-            <span>Projects</span>
-        </a>
-        <a href="/#skills/">
-            <span>Skills</span>
-        </a>
-        <a href="{{site.resume-url}}" target="_blank" rel="noopener noreferrer">
-            <span>Resume</span>
-        </a>
-    </div>
-</nav>
+        <div class="nav-links">
+            <a href="/#projects">Projects</a>
+            <a href="/#skills">Skills</a>
+            <a href="/#contact">Contact</a>
+            <a class="nav-cta" href="{{ site.resume-url }}" target="_blank" rel="noopener noreferrer">
+                Resume <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+        </div>
+    </nav>
+</header>

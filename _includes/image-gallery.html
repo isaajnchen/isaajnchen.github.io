@@ -1,13 +1,15 @@
 {% assign image_paths = include.images | split: "," %}
+{% assign captions = include.captions | split: "|" %}
 {% assign gallery_height = include.height | default: "300" %}
 {% assign page_url_without_index = page.url | remove: 'index/' | remove: 'index' | remove: '.html' %}
 <div class="image-gallery" style="--gallery-height: {{ gallery_height }}px; --gallery-count: {{ image_paths.size }};">
   {% for image_path in image_paths %}
-      {% assign image_name = image_path | strip %}
-      {% if image_name contains 'https://' %}
-          <img src="{{ image_name }}" alt="Project photo" loading="lazy">
-      {% else %}
-          <img src="{{ page_url_without_index }}{{ image_name }}" alt="{{ image_name | split: '.' | first | replace: '-', ' ' }}" loading="lazy">
-      {% endif %}
+    {% assign image_name = image_path | strip %}
+    {% assign caption = captions[forloop.index0] | strip %}
+    {% if image_name contains 'https://' %}{% assign src = image_name %}{% else %}{% assign src = page_url_without_index | append: image_name %}{% endif %}
+    <figure>
+      <img src="{{ src }}" alt="{% if caption != '' %}{{ caption | escape }}{% else %}{{ image_name | split: '/' | last | split: '.' | first | replace: '-', ' ' }}{% endif %}" loading="lazy">
+      {% if caption != '' %}<figcaption>{{ caption }}</figcaption>{% endif %}
+    </figure>
   {% endfor %}
 </div>
