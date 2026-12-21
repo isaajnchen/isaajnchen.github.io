@@ -32,7 +32,7 @@ Weapon at a Glance
 | Belt | MB-section V-belt, 6 mm wide, 230 mm purchased length |
 | Reduction | 1.1:1 |
 | Output pulley | Purchased MB30 V-belt pulley, 30 mm pitch diameter |
-| Input pulley | Custom 3D-printed nylon, bolted to the motor can with 3 M3 screws, 27.273 mm pitch diameter, MB groove 5.25 mm deep and 6.728 mm wide |
+| Input pulley | Custom 3D-printed nylon, bolted through 3 holes into the motor can's M3 taps, 27.273 mm pitch diameter, MB groove 5.25 mm deep and 6.728 mm wide |
 | Center-to-center distance | 71.625 mm, set on the tension rig |
 
 <span style="font-size: 13px">Weapon speed, tip speed, energy, and bite were calculated at our earlier 1.15:1 reduction.</span>
@@ -55,7 +55,7 @@ Brief Design Review
  - Built the transmission in Onshape around a variable table, so changing the reduction ratio automatically resizes the input pulley, groove geometry, and belt length
 
 <b>Custom Pulley Mounting</b>
- - Instead of putting a stock pulley on the motor shaft, I designed a custom 3D-printed nylon input pulley that bolts straight onto the weapon motor's rotating can through its 3 tapped M3 holes on a 14 mm circle
+ - Instead of putting a stock pulley on the motor shaft, I designed a custom 3D-printed nylon input pulley with 3 through holes that bolt straight into the 3 tapped M3 holes on the weapon motor's rotating can (14 mm bolt circle)
  - Mounting on the can kept the transmission compact enough to leave room for the battery, and let us choose our own reduction rather than a stock pulley size
  - Moving from a 1.15:1 to a 1.1:1 reduction enlarged the input pulley, giving 0.736 mm more material around those fastener holes in the nylon
  - CAD gives only a nominal belt length (about 230 mm), so I printed a tension rig with adjustable center-to-center distance to find the real operating tension and true center distance
@@ -65,7 +65,11 @@ Brief Design Review
 </div>
 
 <div style="margin-top: 10px; margin-bottom: 30px;">
-{% include image-gallery.html images="v-groove-section.png, tension-rig.jpg, input-pulley-drawing.png" height="240" captions="V-belt seated in the pulley groove|3D-printed tension rig|Motor can bolt pattern the input pulley mounts to" %}
+{% include image-gallery.html images="input-pulley-drawing.png, v-groove-section.png" height="320" captions="Motor can bolt pattern the input pulley mounts to|MB V-belt seated in the pulley groove" %}
+</div>
+
+<div style="margin-top: 10px; margin-bottom: 30px;">
+{% include image-gallery.html images="tension-rig.jpg" height="360" captions="3D-printed tension rig with adjustable center-to-center distance" %}
 </div>
 
 <b>Drive and Wheels</b>
