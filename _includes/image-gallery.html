@@ -1,36 +1,13 @@
 {% assign image_paths = include.images | split: "," %}
 {% assign gallery_height = include.height | default: "300" %}
-
-<style>
-  .image-gallery {
-    display: flex;
-    gap: 10px; /* Optional: adds nice spacing between the images */
-    width: 100%;
-  }
-  .image-gallery img {
-    height: var(--gallery-height) !important;
-    object-fit: cover; /* Prevents stretching by cropping to match heights */
-    max-width: 100%;
-  }
-</style>
-
-<div class="image-gallery" style="--gallery-height: {{ gallery_height }}px;">
+{% assign page_url_without_index = page.url | remove: 'index/' | remove: 'index' | remove: '.html' %}
+<div class="image-gallery" style="--gallery-height: {{ gallery_height }}px; --gallery-count: {{ image_paths.size }};">
   {% for image_path in image_paths %}
       {% assign image_name = image_path | strip %}
       {% if image_name contains 'https://' %}
-          <img 
-              src="{{ image_name }}"
-              alt="Web image"
-              loading="lazy"
-          />
+          <img src="{{ image_name }}" alt="Project photo" loading="lazy">
       {% else %}
-          {% assign page_url_without_index = page.url | remove: 'index' | remove: '.html' %}
-          <img 
-              src="{{ page_url_without_index }}{{ image_name }}" 
-              alt="{{image_name}}"
-              loading="lazy"
-              onerror="this.onerror=null;this.src=this.src.replace('.webp','.png').replace('.png','.webp');"
-          />
+          <img src="{{ page_url_without_index }}{{ image_name }}" alt="{{ image_name | split: '.' | first | replace: '-', ' ' }}" loading="lazy">
       {% endif %}
   {% endfor %}
 </div>
