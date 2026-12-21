@@ -101,10 +101,10 @@ Maintenance Procedure
 
 I established a 2-person preventive maintenance, servicing, and cross-check protocol that we ran between every match:
 
-1. <b>Split the work by zone.</b> We partitioned the workbench into dedicated left-side and right-side zones so two people could work at once without running into each other.
-2. <b>Cross-check before closing the bay.</b> We swapped sides and checked each other's fastener tightness, conductor insulation, and electronics packaging.
-3. <b>Set wheel clearance against a datum.</b> To guarantee straight tracking and repeatable wheel-chassis clearance, I used the tips of the axle hubs as a flush physical datum on both sides rather than eyeballing the gap.
-4. <b>Counter-hold the weapon shaft.</b> Since the weapon shaft spins freely when torqued from one end, one person held a hex key stationary while the other torqued the opposite end, so both sides tightened evenly.
+1. <b>Split the bench in half.</b> We physically divided the workbench into left and right halves. The person on the left owned every fastener on the left side of the chassis, and the person on the right owned the right, so we never had workspace interference or interrupted each other's workflow.
+2. <b>Swap sides and cross-check.</b> Once both halves were done, we swapped sides and checked each other's fastener tightness, conductor insulation, and electronics packaging before closing the bay.
+3. <b>Use the hub tip as a datum.</b> To keep wheel-chassis clearance while having uniform alignment on both sides for straight driving, I devised using the tip of the hub as a reference set flush to our wheel hubs. This gave us the same alignment, with a clear physical reference, every time.
+4. <b>Counter-hold the weapon shaft.</b> Since the weapon shaft rotates when being tightened from one end, two of us inserted a hex key on each end. One person turned while the other held stationary, so both sides were properly tightened.
 5. <b>Check pulley-belt alignment</b> before the robot went back into the arena.
 
 Results and Lessons
