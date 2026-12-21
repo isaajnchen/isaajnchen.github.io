@@ -1,13 +1,12 @@
 <section id="skills" class="section">
-    <div class="section-head reveal">
-        <span class="section-index">02</span>
+    <div class="section-head">
         <h2>Skills</h2>
     </div>
 
     <div class="skills-grid">
         {% for group in site.skills %}
-        <div class="skill-group reveal">
-            <h3><span class="skill-count">{{ group.tools.size | prepend: '0' | slice: -2, 2 }}</span>{{ group.category }}</h3>
+        <div class="skill-group">
+            <h3>{{ group.category }}</h3>
             <ul>
                 {% for tool in group.tools %}<li>{{ tool }}</li>{% endfor %}
             </ul>

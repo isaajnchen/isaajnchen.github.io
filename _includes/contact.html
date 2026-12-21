@@ -1,24 +1,20 @@
 <section id="contact" class="section">
-    <div class="section-head reveal">
-        <span class="section-index">03</span>
+    <div class="section-head">
         <h2>Contact</h2>
     </div>
 
-    <div class="contact-card reveal">
+    <div class="contact-card">
         <a class="contact-item" href="mailto:{{ site.email }}">
-            <span class="contact-icon"><i class="fa-regular fa-envelope"></i></span>
-            <span><span class="contact-label">Email</span><span class="contact-value">{{ site.email }}</span></span>
+            <span class="contact-value"><i class="fa-regular fa-envelope"></i> {{ site.email }}</span>
             <i class="fa-solid fa-arrow-right contact-arrow"></i>
         </a>
         <a class="contact-item" href="https://www.linkedin.com/in/{{ site.external-links.linkedin }}/" target="_blank" rel="noopener noreferrer">
-            <span class="contact-icon"><i class="fa-brands fa-linkedin-in"></i></span>
-            <span><span class="contact-label">LinkedIn</span><span class="contact-value">linkedin.com/in/{{ site.external-links.linkedin }}</span></span>
+            <span class="contact-value"><i class="fa-brands fa-linkedin"></i> LinkedIn</span>
             <i class="fa-solid fa-arrow-up-right-from-square contact-arrow"></i>
         </a>
         <a class="contact-item" href="{{ site.resume-url }}" target="_blank" rel="noopener noreferrer">
-            <span class="contact-icon"><i class="fa-regular fa-file-lines"></i></span>
-            <span><span class="contact-label">Resume</span><span class="contact-value">Download PDF</span></span>
-            <i class="fa-solid fa-arrow-down contact-arrow"></i>
+            <span class="contact-value"><i class="fa-regular fa-file-lines"></i> Resume</span>
+            <i class="fa-solid fa-arrow-up-right-from-square contact-arrow"></i>
         </a>
     </div>
 </section>
