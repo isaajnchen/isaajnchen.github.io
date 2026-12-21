@@ -102,10 +102,11 @@ Maintenance Procedure
 I established a 2-person preventive maintenance, servicing, and cross-check protocol that we ran between every match:
 
 1. <b>Split the bench in half.</b> We split the work of assembling the structure and chassis by splitting the workbench physically in half, with all the fasteners on the left belonging to the person on the left, and fasteners on the right belonging to the person on the right, so there was no workspace interference.
-2. <b>Swap sides and cross-check.</b> Once both halves were done, we swapped sides and checked each other's fastener tightness, conductor insulation, and electronics packaging before closing the bay.
+2. <b>Swap sides and cross-check.</b> Once both halves were done, we swapped sides and checked each other's fastener tightness, conductor insulation, and electronics packaging.
 3. <b>Use the hub tip as a reference.</b> To ensure wheel-chassis clearance while having uniform alignment on both sides for straight driving, I devised using the tip of the hubs as the reference to be flush to our wheel hubs, so that we would have uniform alignment with a clear physical reference every time.
-4. <b>Counter-hold the weapon shaft.</b> Since the weapon shaft rotates when being tightened from one end, 2 people work together by inserting a hex key on both ends. One person turns, and the other person holds stationary. This way, we can properly tighten both sides simultaneously.
-5. <b>Check pulley-belt alignment</b> before the robot goes back into the arena.
+4. <b>Counter-hold the weapon shaft.</b> Then, since the weapon shaft rotates when being tightened from one end, 2 people work together by inserting a hex key on both ends. One person turns, and the other person holds stationary. This way, we can properly tighten both sides simultaneously.
+5. <b>Check pulley-belt alignment.</b> Before closing up the robot, we checked that the V-belt was sitting in line with both the input and output pulleys.
+6. <b>Attach the top plate.</b> Lastly, once every check was done, we attached the top plate, and the robot was ready for the next match.
 
 Results and Lessons
 ---
