@@ -3,11 +3,10 @@ layout: post
 title: Silicates for Controlled Herbicide Release
 subtitle: September 2025 - June 2026
 description: Working under the guidance of my postdoctoral mentor, I helped develop a biocompatible silicate release formulation for a broadleaf herbicide. My work specifically focused on release rate characterization, crystal pre-treatment, and sol-gel synthesis.
-skills: 
+skills:
   - UV-Vis Spectrophotometry
   - Antisolvent Precipitation
-  - Sol-Gel and Encapsulation Syntheses
-  - Vacuum Filtration
+  - Sol-Gel Synthesis
 main-image: /encapmain.jpeg
 ---
 Release Rate Characterization
