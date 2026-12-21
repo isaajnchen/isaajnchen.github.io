@@ -44,31 +44,25 @@ external-links:    # input only your own url slug. The icons with missing entrie
 
 # Skills Section - Add the list of your Skills by categories/tools. The indentation for each level needs to be precise. 
 skills:
-  - category: Mechanical Design and Fabrication
+  - category: Mechanical
     tools:
       - Parametric CAD (Onshape)
       - CNC Technical Drawings
-      - GD&T
-      - DFMA
       - 3D Printing
       - Polyurethane Casting
-
-  - category: Electromechanical Assembly and Reliability
-    tools:
       - Soldering
-      - Wire Harness Assembly
-      - Multimeter Troubleshooting
+      - Electromechanical Assembly and Troubleshooting
       - Preventive Maintenance
+      - Design for Manufacturing and Assembly (DFMA)
+      - Geometric Dimensioning and Tolerancing (GD&T)
 
-  - category: Laboratory and Process Techniques
+  - category: Lab & Process
     tools:
       - Pelletizing Press
       - Sieve Analysis
       - Sol-Gel Synthesis
       - Antisolvent Precipitation
       - UV-Vis Spectrophotometry
-      - Vacuum and Syringe Filtration
-      - Centrifugation
 
   - category: Software
     tools:
