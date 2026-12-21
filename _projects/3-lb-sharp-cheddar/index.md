@@ -3,7 +3,7 @@ layout: post
 order: 1
 title: 3 lb Combat Robot - <i>Sharp Cheddar</i>
 subtitle: August 2026 - Present
-description: Working in a team of 4, I helped design and build a 3-pound combat robot. As principal designer of the weapon transmission, I modeled and prototyped a 1.1:1 V-belt drive, then established our team's preventive maintenance and cross-check protocol for competition day.
+description: Working in a team of 4, I helped design and build a 3-pound combat robot, focusing on the weapon transmission and preventive maintenance. This was my first time building in the 3 pound weight class, also known as Beetleweight, where there is no restriction on materials.
 skills:
   - Parametric CAD (Onshape)
   - 3D Printing
@@ -17,7 +17,7 @@ main-image: /sharp-cheddar.jpg
 {% include image-gallery.html images="cad-render.png" height="340" captions="Full assembly in Onshape" %}
 </div>
 
-As a builder on Berkeley's combat robotics team, I design hardware with maintainability in mind, perform high-pressure repairs during competitions, and fabricate rapid 3D-printed prototypes to test pulley tension. My 4-person team competed with our 3-lb robot, Sharp Cheddar. Between matches, we implemented preventive maintenance, rapid repairs, and equipment validation. It was a great experience in teamwork and troubleshooting under time pressure.
+As a builder on Berkeley's combat robotics team, I design hardware with maintainability in mind, perform high-pressure repairs during competitions, and fabricate rapid 3D-printed prototypes to test pulley tension. My 4-person robotics team competed with our 3-lb robot, Sharp Cheddar. Between matches, we implemented preventive maintenance, rapid repairs, and equipment validation. It was a great experience in teamwork and troubleshooting under time pressure.
 
 Weapon at a Glance
 ---
@@ -42,24 +42,24 @@ Brief Design Review
 ---
 
 <b>Weapon</b>
- - Custom single-tooth beater, machined from heat-treated 4340 steel by an outside shop
+ - Single-tooth beater machined by an outside shop from heat-treated 4340 steel
  - Mounted on a tapped hollow steel shaft with premade 10 mm inserts
- - Designed with no internal fillets to keep it simple to machine
+ - No internal fillets, to keep it simple to machine
 
 <div style="margin-top: 10px; margin-bottom: 30px;">
 {% include image-gallery.html images="weapon-cad.png, weapon-profile.png" height="240" captions="Beater weapon in Onshape|Side profile of the single tooth" %}
 </div>
 
 <b>V-Belt Weapon Transmission</b>
- - The belt runs on a purchased MB30 pulley on the weapon shaft and a 3D-printed nylon input pulley on the weapon motor, using 6 mm wide MB V-belts
- - A belt drive keeps the motor out of the weapon's direct impact load path
- - Built the transmission in Onshape around a variable table, so changing the reduction ratio automatically resizes the input pulley, groove geometry, and belt length
+ - Purchased MB30 pulley on the weapon shaft, 3D-printed nylon input pulley on the weapon motor, and 6 mm wide MB V-belts
+ - Belt drive keeps the motor out of the weapon's direct impact load path
+ - Onshape model built around a variable table, so changing the reduction ratio automatically resizes the input pulley, groove geometry, and belt length
 
 <b>Custom Pulley Mounting</b>
- - Instead of putting a stock pulley on the motor shaft, I designed a custom 3D-printed nylon input pulley with 3 through holes that bolt straight into the 3 tapped M3 holes on the weapon motor's rotating can (14 mm bolt circle)
- - Mounting on the can kept the transmission compact enough to leave room for the battery, and let us choose our own reduction rather than a stock pulley size
- - Moving from a 1.15:1 to a 1.1:1 reduction enlarged the input pulley, giving 0.736 mm more material around those fastener holes in the nylon
- - CAD gives only a nominal belt length (about 230 mm), so I printed a tension rig with adjustable center-to-center distance to find the real operating tension and true center distance
+
+Rather than putting a stock pulley on the motor shaft, I designed a custom 3D-printed nylon input pulley with 3 through holes that bolt straight into the 3 tapped M3 holes on the weapon motor's rotating can (14 mm bolt circle). Mounting on the can kept the transmission compact enough to leave room for the battery, and let us choose our own reduction instead of being limited to stock pulley sizes. Moving from a 1.15:1 to a 1.1:1 reduction also enlarged the input pulley, which gave 0.736 mm more nylon around those fastener holes.
+
+Since CAD only gives a nominal belt length (about 230 mm), I printed a tension rig with an adjustable center-to-center distance in order to find the real operating tension and true center distance.
 
 <div style="margin-top: 10px; margin-bottom: 30px;">
 {% include image-gallery.html images="cad-transmission.png, belt-variables.png" height="280" captions="Weapon transmission with the top plate removed|Variable table driving the belt and pulley geometry" %}
@@ -74,7 +74,7 @@ Brief Design Review
 </div>
 
 <b>Drive and Wheels</b>
- - 2-wheel brushless direct drive saves space and weight, with 63 mm wheels
+ - 2-wheel brushless direct drive to save space and weight, with 63 mm wheels
  - Polyurethane tires cast in a mold around printed 95A TPU hubs, with an alignment nub, holes for demolding, and a heavy weight holding the hub down while curing
  - 0.04" spring steel cleats around the wheel for traction
 
@@ -83,14 +83,14 @@ Brief Design Review
 </div>
 
 <b>Armor and Frame</b>
- - Sloped 95A TPU armor mounted on standoffs: 30° and 10 mm thick on the sides, 10° and 6 mm thick on the back
+ - Sloped 95A TPU armor on standoffs: 30° and 10 mm thick on the sides, 10° and 6 mm thick on the back
  - UHMW forks bolted to the armor only, so hits don't tear the frame, with a 45° tip to resist bending upward
  - UHMW side and back plates, with carbon fiber top and bottom plates
 
 Improvising Without Our Weapon
 ---
 
-Our custom weapon did not arrive in time for competition, so we ran a substitute weapon that was narrower than the one the transmission was designed around. To keep it centered and keep the belt and pulley in line, we filled the extra space on the weapon shaft with 3D-printed spacers.
+Our custom weapon did not arrive in time for competition, so we had to improvise with a substitute. Since the substitute weapon was narrower and didn't take up the whole shaft length between the chassis frames, we 3D printed spacers to fill the extra space on the weapon shaft, keeping the weapon centered and the belt in line with the pulleys.
 
 <div style="margin-top: 10px; margin-bottom: 30px;">
 {% include image-gallery.html images="top-down.jpg, assembled.jpg" height="380" captions="Top-down view with the substitute weapon and printed spacer|Final assembly on the workbench" %}
@@ -99,13 +99,13 @@ Our custom weapon did not arrive in time for competition, so we ran a substitute
 Maintenance Procedure
 ---
 
-I established a 2-person preventive maintenance, servicing, and cross-check protocol that we ran between every match:
+Between every match, we ran a 2-person preventive maintenance, servicing, and cross-check protocol that I established, covering conductor insulation, electronics packaging, fastener tightness, pulley-belt alignment, and wheel-chassis clearance.
 
-1. <b>Split the bench in half.</b> We physically divided the workbench into left and right halves. The person on the left owned every fastener on the left side of the chassis, and the person on the right owned the right, so we never had workspace interference or interrupted each other's workflow.
-2. <b>Swap sides and cross-check.</b> Once both halves were done, we swapped sides and checked each other's fastener tightness, conductor insulation, and electronics packaging before closing the bay.
-3. <b>Use the hub tip as a datum.</b> To keep wheel-chassis clearance while having uniform alignment on both sides for straight driving, I devised using the tip of the hub as a reference set flush to our wheel hubs. This gave us the same alignment, with a clear physical reference, every time.
-4. <b>Counter-hold the weapon shaft.</b> Since the weapon shaft rotates when being tightened from one end, two of us inserted a hex key on each end. One person turned while the other held stationary, so both sides were properly tightened.
-5. <b>Check pulley-belt alignment</b> before the robot went back into the arena.
+We split the work of assembling the structure and chassis by splitting the workbench physically in half, with all the fasteners on the left belonging to the person on the left, and fasteners on the right belonging to the person on the right, so there was no workspace interference. Once both halves were done, we swapped sides and checked each other's work before closing the bay.
+
+Then, to ensure wheel-chassis clearance while having uniform alignment on both sides for straight driving, I devised using the tip of the hubs as the reference to be flush to our wheel hubs, so that we would have uniform alignment with a clear physical reference every time.
+
+Lastly, since the weapon shaft rotates when being tightened from one end, 2 people work together by inserting a hex key on both ends. One person turns, and the other person holds stationary. This way, we can properly tighten both sides simultaneously.
 
 Results and Lessons
 ---
