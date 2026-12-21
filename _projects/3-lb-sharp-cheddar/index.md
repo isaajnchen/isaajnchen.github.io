@@ -99,13 +99,13 @@ Our custom weapon did not arrive in time for competition, so we had to improvise
 Maintenance Procedure
 ---
 
-Between every match, we ran a 2-person preventive maintenance, servicing, and cross-check protocol that I established, covering conductor insulation, electronics packaging, fastener tightness, pulley-belt alignment, and wheel-chassis clearance.
+I established a 2-person preventive maintenance, servicing, and cross-check protocol that we ran between every match:
 
-We split the work of assembling the structure and chassis by splitting the workbench physically in half, with all the fasteners on the left belonging to the person on the left, and fasteners on the right belonging to the person on the right, so there was no workspace interference. Once both halves were done, we swapped sides and checked each other's work before closing the bay.
-
-Then, to ensure wheel-chassis clearance while having uniform alignment on both sides for straight driving, I devised using the tip of the hubs as the reference to be flush to our wheel hubs, so that we would have uniform alignment with a clear physical reference every time.
-
-Lastly, since the weapon shaft rotates when being tightened from one end, 2 people work together by inserting a hex key on both ends. One person turns, and the other person holds stationary. This way, we can properly tighten both sides simultaneously.
+1. <b>Split the bench in half.</b> We split the work of assembling the structure and chassis by splitting the workbench physically in half, with all the fasteners on the left belonging to the person on the left, and fasteners on the right belonging to the person on the right, so there was no workspace interference.
+2. <b>Swap sides and cross-check.</b> Once both halves were done, we swapped sides and checked each other's fastener tightness, conductor insulation, and electronics packaging before closing the bay.
+3. <b>Use the hub tip as a reference.</b> To ensure wheel-chassis clearance while having uniform alignment on both sides for straight driving, I devised using the tip of the hubs as the reference to be flush to our wheel hubs, so that we would have uniform alignment with a clear physical reference every time.
+4. <b>Counter-hold the weapon shaft.</b> Since the weapon shaft rotates when being tightened from one end, 2 people work together by inserting a hex key on both ends. One person turns, and the other person holds stationary. This way, we can properly tighten both sides simultaneously.
+5. <b>Check pulley-belt alignment</b> before the robot goes back into the arena.
 
 Results and Lessons
 ---
