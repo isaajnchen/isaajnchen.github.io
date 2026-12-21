@@ -1,95 +1,35 @@
+<section class="hero" id="top">
+    <div class="hero-grid">
+        <div class="hero-text">
+            {% if site.role %}<p class="eyebrow"><span class="dot" aria-hidden="true"></span>{{ site.role }}</p>{% endif %}
+            <h1 class="hero-name">{{ site.name }}</h1>
+            {% if site.headline %}<p class="hero-headline">{{ site.headline }}</p>{% endif %}
+            {% if site.pitch %}<p class="hero-pitch">{{ site.pitch }}</p>{% endif %}
+            <p class="hero-intro">{{ site.description }}</p>
 
-<!-- SECTION 1: Hero -->
-<section class="hero-section">
-    <div class="group">
-        <div class="text">
-            <h2>
-                Welcome to My Engineering Portfolio!
-                {% if site.external-links %}
-                <span class="external-links">
-                    {% assign platforms = "linkedin,x-twitter,github,stackoverflow,discord,medium,threads,bluesky,instagram,youtube" | split: "," %}
-                    {% for platform in platforms %}
-                        {% if site.external-links[platform] %}
-                            {% case platform %}
-                            {% when 'linkedin' %}
-                            <a href="https://www.linkedin.com/in/{{ site.external-links[platform] }}/" target="_blank">
-                                <i class="fa-brands fa-linkedin"></i>
-                            </a>
-                        
-                            {% when 'github' %}
-                                <a href="https://github.com/{{ site.external-links[platform] }}/" target="_blank">
-                                    <i class="fa-brands fa-github"></i>
-                                </a>
-                            
-                            {% when 'stackoverflow' %}
-                                <a href="https://stackoverflow.com/users/{{ site.external-links[platform] }}/" target="_blank">
-                                    <i class="fa-brands fa-stack-overflow"></i>
-                                </a>
-                            
-                            {% when 'discord' %}
-                                <a href="https://discord.com/users/{{ site.external-links[platform] }}/" target="_blank">
-                                    <i class="fa-brands fa-discord"></i>
-                                </a>
-                            
-                            {% when 'medium' %}
-                                <a href="https://medium.com/@{{ site.external-links[platform] }}/" target="_blank">
-                                    <i class="fa-brands fa-medium"></i>
-                                </a>
-                            
-                            {% when 'x-twitter' %}
-                                <a href="https://x.com/{{ site.external-links[platform] }}/" target="_blank">
-                                    <i class="fa-brands fa-x-twitter"></i>
-                                </a>
-                            
-                            {% when 'threads' %}
-                                <a href="https://threads.net/@{{ site.external-links[platform] }}/" target="_blank">
-                                    <i class="fa-brands fa-threads"></i>
-                                </a>
-                            
-                            {% when 'bluesky' %}
-                                <a href="https://bsky.app/profile/{{ site.external-links[platform] }}/" target="_blank">
-                                    <i class="fa-solid fa-cloud"></i>
-                                </a>
-                            
-                            {% when 'instagram' %}
-                                <a href="https://instagram.com/{{ site.external-links[platform] }}/" target="_blank">
-                                    <i class="fa-brands fa-instagram"></i>
-                                </a>
-                            
-                            {% when 'youtube' %}
-                                <a href="https://youtube.com/@{{ site.external-links[platform] }}/" target="_blank">
-                                    <i class="fa-brands fa-youtube"></i>
-                                </a>
-
-                            {% endcase %}
-                        {% endif %}
-                    {% endfor %}
-                </span>
+            <div class="hero-actions">
+                <a class="btn btn-primary" href="{{ site.resume-url }}" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-regular fa-file-lines"></i> Resume
+                </a>
+                {% if site.external-links.linkedin %}
+                <a class="btn btn-ghost" href="https://www.linkedin.com/in/{{ site.external-links.linkedin }}/" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-linkedin"></i> LinkedIn
+                </a>
                 {% endif %}
-            </h2>
-            
-            {% if site.headline %}<h3> {{site.headline}} </h3>{% endif %}
-            <p> {{site.description}}</p>
-            <div class="links">
-                <a href="#projects">
-                    <i class="fa-solid fa-pen"></i>
-                    <span>Projects</span>
+                {% if site.email %}
+                <a class="btn btn-ghost" href="mailto:{{ site.email }}">
+                    <i class="fa-regular fa-envelope"></i> Email
                 </a>
-                 <a href="#skills">
-                    <i class="fa-solid fa-hammer"></i>
-                    <span>Skills</span>
-                </a>
-                <a href="#contact">
-                    <i class="fa-solid fa-envelope"></i>
-                    <span>Contact Me</span>
-                </a>
+                {% endif %}
             </div>
-            
         </div>
-        <div class="headshot">
-            <img src= {{site.profile_image}} alt="john doe headshot">       
+
+        <div class="hero-photo">
+            <div class="photo-frame">
+                <img src="{{ site.profile_image | remove_first: '.' }}" alt="Portrait of {{ site.name }}" width="560" height="560">
+            </div>
+            <span class="corner tl" aria-hidden="true"></span>
+            <span class="corner br" aria-hidden="true"></span>
         </div>
     </div>
-    
 </section>
-

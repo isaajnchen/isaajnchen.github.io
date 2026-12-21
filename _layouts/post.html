@@ -3,52 +3,102 @@ layout: wrapper
 ---
 {% assign folder_path = page.path | split: "/" | slice: 0, 2 | join: "/" %}
 {% assign image_path = "/" | append: folder_path | append: page['main-image'] %}
-<article class="post-view">
-    <a class="post-back" href="/#projects"><i class="fa-solid fa-arrow-left"></i> All projects</a>
+<article class="post">
+    <header class="post-hero">
+        <a class="post-back" href="/#projects"><i class="fa-solid fa-arrow-left"></i> All projects</a>
+        <div class="post-hero-grid">
+            <div class="post-heading">
+                <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Project</p>
+                <h1>{{ page.title }}</h1>
+                {% if page.description %}<p class="post-lead">{{ page.description }}</p>{% endif %}
+            </div>
+            <aside class="spec-sheet" aria-label="Project details">
+                {% if page.subtitle %}
+                <div class="spec-row">
+                    <span class="spec-key">Timeline</span>
+                    <span class="spec-val">{{ page.subtitle }}</span>
+                </div>
+                {% endif %}
+                {% if page.skills %}
+                <div class="spec-row">
+                    <span class="spec-key">Skills</span>
+                    <ul class="tags">
+                        {% for skill in page.skills %}<li>{{ skill }}</li>{% endfor %}
+                    </ul>
+                </div>
+                {% endif %}
+            </aside>
+        </div>
+    </header>
 
     <figure class="post-cover">
         <img src="{{ image_path }}" alt="{{ page.title | strip_html }}">
     </figure>
 
-    <header class="post-header">
-        {% if page.subtitle %}<p class="post-date">{{ page.subtitle }}</p>{% endif %}
-        <h1>{{ page.title }}</h1>
-        {% if page.skills %}
-        <ul class="post-skills">
-            {% for skill in page.skills %}<li>{{ skill }}</li>{% endfor %}
-        </ul>
-        {% endif %}
-    </header>
-
-    {% if page.description %}
-    <section class="post-overview">
-        <h2>Project Overview</h2>
-        <p>{{ page.description }}</p>
-    </section>
-    {% endif %}
-
     <div class="post-body">
         {{ content }}
     </div>
+
+    {% assign others = site.projects | where_exp: "p", "p.url != page.url" %}
+    {% if others.size > 0 %}
+    <nav class="more-projects" aria-label="More projects">
+        <p class="more-label">More projects</p>
+        <div class="more-grid">
+            {% for p in others %}
+            {% assign p_folder = p.path | split: "/" | slice: 0, 2 | join: "/" %}
+            <a class="more-card" href="{{ p.url }}">
+                <img src="/{{ p_folder }}{{ p['main-image'] }}" alt="" loading="lazy">
+                <span>
+                    {% if p.subtitle %}<span class="card-date">{{ p.subtitle }}</span>{% endif %}
+                    <span class="more-title">{{ p.title }}</span>
+                </span>
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            {% endfor %}
+        </div>
+    </nav>
+    {% endif %}
 </article>
 
 <div class="lightbox" id="lightbox" hidden>
-    <button class="lightbox-close" type="button" aria-label="Close">&times;</button>
-    <img alt="">
+    <button class="lightbox-btn lightbox-close" type="button" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    <button class="lightbox-btn lightbox-prev" type="button" aria-label="Previous photo"><i class="fa-solid fa-chevron-left"></i></button>
+    <figure>
+        <img alt="">
+        <figcaption></figcaption>
+    </figure>
+    <button class="lightbox-btn lightbox-next" type="button" aria-label="Next photo"><i class="fa-solid fa-chevron-right"></i></button>
 </div>
 <script>
 (function () {
     var box = document.getElementById('lightbox');
     var big = box.querySelector('img');
-    document.querySelectorAll('.post-body .image-gallery img').forEach(function (img) {
-        img.addEventListener('click', function () {
-            big.src = img.currentSrc || img.src;
-            big.alt = img.alt;
-            box.hidden = false;
-        });
+    var cap = box.querySelector('figcaption');
+    var imgs = Array.prototype.slice.call(document.querySelectorAll('.post-body .image-gallery img, .post-cover img'));
+    var idx = 0;
+    function show(i) {
+        idx = (i + imgs.length) % imgs.length;
+        var img = imgs[idx];
+        var fc = img.parentNode.querySelector('figcaption');
+        big.src = img.currentSrc || img.src;
+        big.alt = img.alt;
+        cap.textContent = fc ? fc.textContent : '';
+        box.hidden = false;
+        document.body.style.overflow = 'hidden';
+    }
+    function close() { box.hidden = true; big.src = ''; document.body.style.overflow = ''; }
+    imgs.forEach(function (img, i) {
+        img.addEventListener('click', function () { show(i); });
     });
-    function close() { box.hidden = true; big.src = ''; }
-    box.addEventListener('click', close);
-    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+    box.querySelector('.lightbox-prev').addEventListener('click', function (e) { e.stopPropagation(); show(idx - 1); });
+    box.querySelector('.lightbox-next').addEventListener('click', function (e) { e.stopPropagation(); show(idx + 1); });
+    box.querySelector('.lightbox-close').addEventListener('click', close);
+    box.addEventListener('click', function (e) { if (e.target === box) close(); });
+    document.addEventListener('keydown', function (e) {
+        if (box.hidden) return;
+        if (e.key === 'Escape') close();
+        if (e.key === 'ArrowLeft') show(idx - 1);
+        if (e.key === 'ArrowRight') show(idx + 1);
+    });
 })();
 </script>

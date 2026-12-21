@@ -13,6 +13,10 @@ title: Isaac Chen's Portfolio # This is what shows up in the tab of the browser
 
 # Hero Section
 name: Isaac Chen
+role: Chemical Engineering · UC Berkeley
+email: isaajnchen@gmail.com
+pitch: >-
+  While I enjoy the first principles, theoretical curriculum of Chemical Engineering, I also love hands on mechanical problem solving. I believe that rigorous design and scaleup of any manufacturing process requires intuition for real-world failures and reliability considerations, which I have been building through my combat robotics and laboratory experiences.
 headline:
 description: >- # dont remove this line. this will ignore all new lines until the next section
   I am currently a third-year undergraduate student in 
@@ -79,13 +83,14 @@ formspree-key:
 
 
 # Active theme (Updatethis to switch themes). Make sure to keep the indentation the samne.
-colors: # this is the basic theme
-  text: "#1a1c20"
-  border: "#ddd"
-  link: "#4a76ee"
-  highlight: "#0c0cf2"
+colors: # custom engineering theme
+  text: "#0e1726"
+  muted: "#5a6577"
+  border: "#e4e7ec"
+  link: "#2b57e0"
+  highlight: "#1a3fb8"
   background: "#ffffff"
-  light_background: "#f3f5fb"
+  light_background: "#f5f7fa"
 
 # A few examples. 
 basic theme:

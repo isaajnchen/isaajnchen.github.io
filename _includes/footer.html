@@ -1,38 +1,11 @@
-<!-- Footer Section: Back to Top & Credits -->
-<footer style="text-align: center; margin: 3rem auto 3rem auto; font-family: sans-serif; padding: 0 1rem;">
-  
-  <!-- Back to Top Button (Reduced bottom margin from 2rem to 1.2rem) -->
-  <div style="margin-bottom: 1.2rem;">
-    <a href="#" style="
-      text-decoration: none;
-      color: #4285f4;
-      font-weight: 600;
-      font-size: 0.95rem;
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      padding: 0.6rem 1.2rem;
-      border: 1px solid #cbd5e1;
-      border-radius: 20px;
-      background-color: white;
-      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
-      transition: all 0.2s ease;
-    ">
-      ↑ Back to Top
-    </a>
-  </div>
-
-  <!-- Retained & Styled License / Contact Information -->
-  <div style="font-size: 0.85rem; color: #64748b; line-height: 1.6; max-width: 600px; margin: 0 auto;">
-    <p style="margin: 0 0 0.25rem 0;">
-      For any question or suggestion for the portfolio template or projects, reach out 
-      <a href="#" style="color: #4285f4; text-decoration: none; font-weight: 500;">Here</a>
-    </p>
-    <p style="margin: 0; font-size: 0.75rem; color: #94a3b8;">
-      Free-To-Engineer portfolio template © 2025 by 
-      <a href="https://lowinertia.com" target="_blank" style="color: inherit; text-decoration: underline;">lowinertia.com</a> 
-      is licensed under <a href="https://creativecommons.org" target="_blank" style="color: inherit; text-decoration: underline;">CC BY 4.0</a>
-    </p>
-  </div>
-
+<footer class="site-footer">
+    <div class="footer-inner">
+        <p class="footer-name">© {{ 'now' | date: '%Y' }} {{ site.name }}</p>
+        <p class="footer-credit">
+            Built on the Free-To-Engineer template by
+            <a href="https://lowinertia.com" target="_blank" rel="noopener noreferrer">lowinertia.com</a>,
+            licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>
+        </p>
+        <a class="to-top" href="#">Back to top <i class="fa-solid fa-arrow-up"></i></a>
+    </div>
 </footer>
