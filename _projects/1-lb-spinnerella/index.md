@@ -1,5 +1,6 @@
 ---
 layout: post
+order: 2
 title: 1 lb Combat Robot - <i>Spinnerella</i>
 subtitle: February 2026 - May 2026
 description: Working in a team of 4, I helped design and build a 1-pound combat robot, focusing on electrical assembly, repairs, and safety supervision. This was my first semester with Berkeley Combat Robotics, as well as my first time building a combat robot.

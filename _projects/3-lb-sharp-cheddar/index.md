@@ -1,5 +1,6 @@
 ---
 layout: post
+order: 1
 title: 3 lb Combat Robot - <i>Sharp Cheddar</i>
 subtitle: August 2026 - Present
 description: Working in a team of 4, I helped design and build a 3-pound combat robot. As principal designer of the weapon transmission, I modeled and prototyped a 1.1:1 V-belt drive, then established our team's preventive maintenance and cross-check protocol for competition day.
@@ -108,6 +109,13 @@ I established a 2-person preventive maintenance, servicing, and cross-check prot
 
 Results and Lessons
 ---
+
+<div style="margin-top: 10px; margin-bottom: 30px;">
+<video controls preload="metadata" playsinline poster="/projects/3-lb-sharp-cheddar/fight-poster.jpg" style="width: 100%; border-radius: 12px; background: #000;">
+  <source src="/projects/3-lb-sharp-cheddar/fight.mp4" type="video/mp4">
+</video>
+<p style="font-size: 13px; margin-top: 6px;">Sharp Cheddar vs. Helleborongus</p>
+</div>
 
 My proudest moment was seeing the successful spin-up and reliable operation of our weapon transmission, of which I was the principal designer.
 

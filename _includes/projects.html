@@ -5,7 +5,7 @@
     </div>
 
     <div class="project-grid">
-        {% assign projects = site.projects %}
+        {% assign projects = site.projects | sort: "order", "last" %}
         {% for item in projects %}
         {% assign folder_path = item.path | split: "/" | slice: 0, 2 | join: "/" %}
         {% assign image_path = "/" | append: folder_path | append: item['main-image'] %}
