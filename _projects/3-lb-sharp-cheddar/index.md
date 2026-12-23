@@ -57,7 +57,7 @@ Brief Design Review
 
 <b>Custom Pulley Mounting</b>
 
-Rather than putting a stock pulley on the motor shaft, I designed a custom 3D-printed nylon input pulley with 3 through holes that bolt straight into the 3 tapped M3 holes on the weapon motor's rotating can (14 mm bolt circle). Mounting on the can kept the transmission compact enough to leave room for the battery. Additionally, it let us choose our own reduction instead of being limited to stock pulley sizes. Moreover, moving from a 1.15 : 1 to a 1.1 : 1 reduction enlarged the input pulley, giving 0.736 mm more nylon around those fastener holes.
+Rather than putting a stock pulley on the motor shaft, I designed a custom 3D-printed nylon input pulley with 3 through holes that bolt straight into the 3 tapped M3 holes on the weapon motor's rotating can (14 mm bolt circle). Mounting on the can kept the transmission compact enough to leave room for the battery. Additionally, it let us choose our own reduction instead of being limited to stock pulley sizes. Moving from a 1.15 : 1 to a 1.1 : 1 reduction also enlarged the input pulley, leaving more nylon around those fastener holes.
 
 Since CAD only gives a nominal belt length (about 230 mm), I printed a tension rig with an adjustable center-to-center distance in order to find the real operating tension and true center distance. From this rig, we set our final center-to-center distance at 71.625 mm.
 
